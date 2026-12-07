@@ -1,24 +1,3 @@
-# Assessment Web Developer Jr
-
-Entidades de ejemplo: Productos con id, nombre, descripcion, estado y fecha_creacion.
-
-## Estructura
-- task-1-laravel-api: API RESTful CRUD en Laravel
-- task-2-python: Script Python que lee CSV y genera informe JSON
-- task-3-react: Componente React con filtro por estado
-- task-4-css: Panel de control con Grid/Flexbox responsivo
-- task-5-logica: Funcion Python top 3 descripciones mas largas
-- task-5-sql: Query SQL top 3 descripciones mas largas
-
-## Como probar
-- Tarea 2: `python reporte.py entidades.csv`
-- Tarea 5: `python top_descripciones.py`
-
-## Supuestos
-- Se uso JSON estatico en Tarea 3 como API simulada.
-- Los datos son de ejemplo, a discrecion del candidato.
-
-
 ## Uso de IA, prompts, modelos y herramientas
 
 Por indicación de Abraham, en esta ocasión se permitió el uso de IA como apoyo.
@@ -37,7 +16,7 @@ La lógica, decisiones, correcciones y validación final del código fueron real
 - React / JavaScript / CSS - Tarea 3 y Tarea 4
 
 ### Prompts utilizados
-1. "Ayúdame a revisar la estructura de la migracion de Laravel para la tabla tasks"
+1. "Ayúdame a revisar la estructura de la migración de Laravel para la tabla tasks"
 2. "Revisa mi código y dime si cumple con lo que pide el assessment"
 3. "Ayúdame a revisar el script en Python para el CSV y el JSON"
 4. "Ayúdame a revisar el componente en React con lista, filtro y estados"
