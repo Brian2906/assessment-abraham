@@ -1,63 +1,76 @@
+/* Estilos para el componente EntidadesList */
+/* Se usa para mostrar las tarjetas de entidades con filtros por estado */
+
+/* Contenedor principal, centra todo y le da un ancho máximo */
 .container {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 20px;
-  font-family: sans-serif;
+  max-width: 900px; /* No se estira de más en pantallas grandes */
+  margin: 0 auto; /* Centra el contenedor en la página */
+  padding: 20px; /* Espacio por dentro */
+  font-family: sans-serif; /* Fuente simple y legible */
 }
 
+/* Contenedor de los botones de filtro: Todos, Activos, Inactivos */
 .filtros {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
+  display: flex; /* Pone los botones en fila */
+  gap: 10px; /* Separación entre botones */
+  margin-bottom: 20px; /* Separación con la lista de abajo */
 }
 
+/* Estilo base para todos los botones de filtro */
 .filtros button {
-  padding: 10px 18px;
-  border: 1px solid #ccc;
-  background: white;
-  border-radius: 8px;
-  cursor: pointer;
+  padding: 10px 18px; /* Tamaño del botón */
+  border: 1px solid #ccc; /* Borde gris claro */
+  background: white; /* Fondo blanco */
+  border-radius: 8px; /* Esquinas redondeadas */
+  cursor: pointer; /* Cambia el cursor a manita al pasar el mouse */
 }
 
+/* Estilo del botón que está seleccionado */
 .filtros button.active {
-  background: #2563eb;
-  color: white;
-  border-color: #2563eb;
+  background: #2563eb; /* Azul */
+  color: white; /* Texto blanco */
+  border-color: #2563eb; /* Borde del mismo azul */
 }
 
+/* Lista de tarjetas, se acomoda en cuadrícula */
 .lista {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 15px;
+  display: grid; /* Usa grid para las tarjetas */
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Tantas columnas como quepan, mínimo 250px */
+  gap: 15px; /* Separación entre tarjetas */
 }
 
+/* Tarjeta individual de cada entidad */
 .card {
-  padding: 16px;
-  border-radius: 12px;
-  border: 1px solid #ddd;
-  background: #f9fafb;
+  padding: 16px; /* Espacio por dentro */
+  border-radius: 12px; /* Esquinas redondeadas */
+  border: 1px solid #ddd; /* Borde gris */
+  background: #f9fafb; /* Gris muy clarito */
 }
 
+/* Tarjeta de entidad activa: línea verde a la izquierda */
 .card.activo {
-  border-left: 5px solid #22c55e;
+  border-left: 5px solid #22c55e; /* Verde */
 }
 
+/* Tarjeta de entidad inactiva: línea roja y un poco transparente */
 .card.inactivo {
-  border-left: 5px solid #ef4444;
-  opacity: 0.8;
+  border-left: 5px solid #ef4444; /* Rojo */
+  opacity: 0.8; /* Se ve un poco apagada */
 }
 
+/* Etiqueta de estado dentro de la tarjeta, por ejemplo Activo o Inactivo */
 .card span {
-  display: block;
-  margin-top: 10px;
-  font-weight: bold;
+  display: block; /* La pone en su propia línea */
+  margin-top: 10px; /* Separación con lo de arriba */
+  font-weight: bold; /* En negritas */
 }
 
+/* Ajuste para celular, pantallas de 600px o menos */
 @media (max-width: 600px) {
   .filtros {
-    flex-direction: column;
+    flex-direction: column; /* Botones uno abajo de otro */
   }
   .lista {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr; /* Una sola columna de tarjetas */
   }
 }
