@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Producto A",
+    "descripcion": "Producto de uso diario para el hogar",
+    "estado": "activo",
+    "fecha_creacion": "2026-01-10T10:00:00"
+  },
+  {
+    "id": 2,
+    "nombre": "Producto B",
+    "descripcion": "",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-01-11T10:00:00"
+  },
+  {
+    "id": 3,
+    "nombre": "Producto C",
+    "descripcion": "Producto premium con garantia extendida",
+    "estado": "activo",
+    "fecha_creacion": "2026-01-12T10:00:00"
+  },
+  {
+    "id": 4,
+    "nombre": "Producto D",
+    "descripcion": "",
+    "estado": "inactivo",
+    "fecha_creacion": "2026-01-13T10:00:00"
+  },
+  {
+    "id": 5,
+    "nombre": "Producto E",
+    "descripcion": "Producto nuevo de temporada",
+    "estado": "activo",
+    "fecha_creacion": "2026-01-14T10:00:00"
+  }
+]
