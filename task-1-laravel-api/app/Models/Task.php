@@ -10,8 +10,8 @@ class Task extends Model
     use HasFactory;
 
     protected $fillable = [
-        'title',
-        'description',
-        'status',
+        'nombre',
+        'descripcion',
+        'estado',
     ];
 }
