@@ -1,20 +1,27 @@
+<!-- Tarea 4 - Panel de Control con CSS -->
+<!-- Estructura de un dashboard: header, menú lateral, contenido principal -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Panel de Control</title>
+  <meta charset="UTF-8"> <!-- Para que salgan bien los acentos y ñ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Para que se adapte al celular -->
+  <title>Panel de Control</title> <!-- Título de la pestaña del navegador -->
+  <!-- Conecta este HTML con el archivo de estilos -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- Contenedor principal de todo el layout -->
   <div class="layout">
+    <!-- Parte de arriba: título y bienvenida -->
     <header class="header">
       <h1>Panel de Control</h1>
       <span>Bienvenido, Admin</span>
     </header>
 
+    <!-- Menú lateral con las secciones del panel -->
     <aside class="sidebar">
       <nav>
+        <!-- Dashboard está marcado como activo, es la sección actual -->
         <a href="#" class="active">Dashboard</a>
         <a href="#">Entidades</a>
         <a href="#">Usuarios</a>
@@ -23,13 +30,16 @@
       </nav>
     </aside>
 
+    <!-- Contenido principal del panel -->
     <main class="content">
       <h2>Resumen</h2>
+      <!-- Tarjetas con los números del resumen -->
       <div class="cards">
         <div class="card"><h3>120</h3><p>Entidades activas</p></div>
         <div class="card"><h3>35</h3><p>Entidades inactivas</p></div>
         <div class="card"><h3>155</h3><p>Total entidades</p></div>
       </div>
+      <!-- Panel con la última actividad del sistema -->
       <div class="panel">
         <h3>Última actividad</h3>
         <p>Se creó la entidad Producto E el 2026-01-14</p>
