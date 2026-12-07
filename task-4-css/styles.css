@@ -1,90 +1,110 @@
+/* Tarea 4 - Estilos del Panel de Control */
+/* Se usa CSS Grid para el layout y Flexbox para acomodar las tarjetas y el menú */
+
+/* Reseteo: quita márgenes y paddings que pone el navegador por defecto */
+/* box-sizing hace que el padding no haga más grande la caja */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Estilo general de toda la página */
 body {
   font-family: sans-serif;
-  background: #f1f5f9;
+  background: #f1f5f9; /* Gris clarito de fondo */
 }
 
+/* Contenedor principal, usa Grid para dividir la pantalla */
+/* header arriba, sidebar a la izquierda y contenido a la derecha */
 .layout {
   display: grid;
   grid-template-areas:
     "header header"
     "sidebar content";
-  grid-template-columns: 220px 1fr;
-  grid-template-rows: 70px 1fr;
-  min-height: 100vh;
+  grid-template-columns: 220px 1fr; /* Sidebar 220px, contenido lo que sobre */
+  grid-template-rows: 70px 1fr; /* Header 70px, resto para el contenido */
+  min-height: 100vh; /* Que ocupe todo el alto de la pantalla */
 }
 
+/* Barra de arriba, color oscuro */
 .header {
   grid-area: header;
   background: #1e293b;
   color: white;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-between; /* Título a la izquierda, bienvenida a la derecha */
   align-items: center;
   padding: 0 20px;
 }
 
+/* Menú lateral blanco */
 .sidebar {
   grid-area: sidebar;
   background: white;
   padding: 20px;
-  border-right: 1px solid #ddd;
+  border-right: 1px solid #ddd; /* Línea que separa el menú del contenido */
 }
 
+/* Links del menú uno abajo del otro con espacio */
 .sidebar nav {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
+/* Estilo de cada link del menú */
 .sidebar a {
-  text-decoration: none;
+  text-decoration: none; /* Quita el subrayado */
   color: #334155;
   padding: 12px;
-  border-radius: 8px;
+  border-radius: 8px; /* Esquinas redondeadas */
 }
 
+/* Cuando pasas el mouse por un link se pone gris */
 .sidebar a:hover {
   background: #e2e8f0;
 }
 
+/* Link activo, el de Dashboard, se pone azul con letra blanca */
 .sidebar a.active {
   background: #2563eb;
   color: white;
 }
 
+/* Zona del contenido principal */
 .content {
   grid-area: content;
   padding: 25px;
 }
 
+/* Contenedor de las 3 tarjetas, en fila y con espacio entre ellas */
 .cards {
   display: flex;
   gap: 15px;
   margin: 20px 0;
-  flex-wrap: wrap;
+  flex-wrap: wrap; /* Si no caben, bajan a la siguiente línea */
 }
 
+/* Cada tarjeta blanca con sombra */
 .card {
   background: white;
   padding: 20px;
   border-radius: 12px;
   flex: 1;
-  min-width: 180px;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  min-width: 180px; /* Que no se hagan más chiquitas que esto */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1); /* Sombrita suave */
 }
 
+/* Panel de última actividad, igual que las tarjetas */
 .panel {
   background: white;
   padding: 20px;
   border-radius: 12px;
 }
 
+/* Responsive: si la pantalla es de menos de 700px, como un celular */
+/* Todo se apila: header arriba, menú en medio y contenido abajo */
 @media (max-width: 700px) {
   .layout {
     grid-template-areas:
@@ -94,6 +114,7 @@ body {
     grid-template-columns: 1fr;
     grid-template-rows: auto auto 1fr;
   }
+  /* En celular el menú ya no es vertical, es horizontal y se puede deslizar */
   .sidebar nav {
     flex-direction: row;
     overflow-x: auto;
