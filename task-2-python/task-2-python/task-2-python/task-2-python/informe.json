@@ -1,0 +1,15 @@
+{
+  "total": 5,
+  "activas": 3,
+  "inactivas": 2,
+  "sin_descripcion": [
+    {
+      "id": "2",
+      "nombre": "Producto B"
+    },
+    {
+      "id": "4",
+      "nombre": "Producto D"
+    }
+  ]
+}
