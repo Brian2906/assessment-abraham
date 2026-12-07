@@ -20,8 +20,10 @@ return new class extends Migration
             $table->text('descripcion')->nullable();
             // Estado de la tarea, solo puede ser activo o inactivo
             $table->enum('estado', ['activo', 'inactivo'])->default('activo');
-            // Fechas automáticas de creación y actualización
-            $table->timestamps(); // created_at = fecha_creacion, updated_at
+            // Fecha de creacion de la tarea
+            $table->timestamp('fecha_creacion')->useCurrent();
+            // Fecha de ultima actualizacion, puede ir vacia al crear
+            $table->timestamp('updated_at')->nullable();
         });
     }
 
